@@ -74,7 +74,7 @@
         <section id="stay-in-loop">
             <h2>Stay in the Loop</h2>
             <div class="email-capture">
-                <form name="team-dogs" method="POST" netlify netlify-honeypot="bot-field">
+                <form name="team-dogs" method="POST" action="/join">
                     <input type="hidden" name="form-name" value="team-dogs">
                     <input type="hidden" name="team" value="dogs">
                     <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
@@ -82,7 +82,7 @@
                     <input type="email" name="email" placeholder="Your email" required>
                     <button type="submit">Join Team Dogs</button>
                 </form>
-                <form name="team-cats" method="POST" netlify netlify-honeypot="bot-field">
+                <form name="team-cats" method="POST" action="/join">
                     <input type="hidden" name="form-name" value="team-cats">
                     <input type="hidden" name="team" value="cats">
                     <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
